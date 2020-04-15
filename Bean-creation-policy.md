@@ -1,0 +1,1 @@
+To create bean we need to do stuff
